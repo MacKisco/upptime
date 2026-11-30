@@ -4,17 +4,17 @@
     "url": "https://lepetitatelierluthi.fr",
     "icon": "https://icons.duckduckgo.com/ip3/lepetitatelierluthi.fr.ico",
     "slug": "le-petit-atelier-luthi",
-    "status": "up",
+    "status": "down",
     "uptime": "99.10%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "98.96%",
-    "time": 996,
-    "timeDay": 1231,
-    "timeWeek": 1257,
-    "timeMonth": 1179,
-    "timeYear": 958,
+    "time": 995,
+    "timeDay": 448,
+    "timeWeek": 1146,
+    "timeMonth": 1163,
+    "timeYear": 956,
     "dailyMinutesDown": {
       "2025-12-09": 24,
       "2025-12-10": 74,
@@ -93,7 +93,8 @@
       "2026-10-25": 111,
       "2026-10-27": 349,
       "2026-10-28": 406,
-      "2026-11-02": 16
+      "2026-11-02": 16,
+      "2026-11-30": 0
     }
   },
   {
@@ -106,11 +107,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "92.54%",
-    "time": 367,
-    "timeDay": 209,
-    "timeWeek": 230,
-    "timeMonth": 241,
+    "uptimeYear": "92.81%",
+    "time": 365,
+    "timeDay": 117,
+    "timeWeek": 205,
+    "timeMonth": 238,
     "timeYear": 210,
     "dailyMinutesDown": {
       "2025-12-26": 566,
@@ -138,8 +139,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   },
   {
@@ -153,10 +153,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 318,
-    "timeDay": 309,
-    "timeWeek": 321,
-    "timeMonth": 438,
+    "time": 319,
+    "timeDay": 395,
+    "timeWeek": 332,
+    "timeMonth": 429,
     "timeYear": 363,
     "dailyMinutesDown": {
       "2026-05-10": 103,
@@ -169,18 +169,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/aviva-stats.netlify.app.ico",
     "slug": "aviva-stats",
     "status": "down",
-    "uptime": "79.33%",
+    "uptime": "79.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 125,
-    "timeDay": 69,
-    "timeWeek": 79,
-    "timeMonth": 81,
+    "timeDay": 177,
+    "timeWeek": 98,
+    "timeMonth": 84,
     "timeYear": 103,
     "dailyMinutesDown": {
-      "2026-11-29": 248,
+      "2026-11-30": 236,
+      "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
@@ -543,8 +544,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   }
 ]
