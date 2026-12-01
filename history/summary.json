@@ -6,15 +6,15 @@
     "slug": "le-petit-atelier-luthi",
     "status": "up",
     "uptime": "99.10%",
-    "uptimeDay": "83.07%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "97.58%",
     "uptimeMonth": "99.41%",
     "uptimeYear": "98.92%",
-    "time": 995,
-    "timeDay": 810,
-    "timeWeek": 1149,
-    "timeMonth": 1163,
-    "timeYear": 956,
+    "time": 996,
+    "timeDay": 1677,
+    "timeWeek": 1227,
+    "timeMonth": 1216,
+    "timeYear": 957,
     "dailyMinutesDown": {
       "2025-12-09": 24,
       "2025-12-10": 74,
@@ -107,11 +107,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "92.86%",
-    "time": 365,
-    "timeDay": 117,
-    "timeWeek": 205,
-    "timeMonth": 238,
+    "uptimeYear": "93.19%",
+    "time": 363,
+    "timeDay": 267,
+    "timeWeek": 201,
+    "timeMonth": 242,
     "timeYear": 210,
     "dailyMinutesDown": {
       "2025-12-26": 566,
@@ -138,8 +138,7 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2025-12-01": 1440
+      "2025-12-02": 1440
     }
   },
   {
@@ -154,10 +153,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 319,
-    "timeDay": 395,
-    "timeWeek": 332,
-    "timeMonth": 429,
-    "timeYear": 363,
+    "timeDay": 463,
+    "timeWeek": 369,
+    "timeMonth": 421,
+    "timeYear": 364,
     "dailyMinutesDown": {
       "2026-05-10": 103,
       "2026-05-19": 79
@@ -169,18 +168,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/aviva-stats.netlify.app.ico",
     "slug": "aviva-stats",
     "status": "down",
-    "uptime": "79.29%",
+    "uptime": "79.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "0.00%",
+    "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 125,
-    "timeDay": 177,
-    "timeWeek": 98,
-    "timeMonth": 84,
-    "timeYear": 103,
+    "time": 124,
+    "timeDay": 125,
+    "timeWeek": 109,
+    "timeMonth": 87,
+    "timeYear": 104,
     "dailyMinutesDown": {
-      "2026-11-30": 480,
+      "2026-12-01": 751,
+      "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
@@ -543,8 +543,7 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2025-12-01": 1440
+      "2025-12-02": 1440
     }
   }
 ]
